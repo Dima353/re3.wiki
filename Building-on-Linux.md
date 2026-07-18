@@ -11,7 +11,7 @@ and compilers set up, i.e. for Ubuntu you should install `build-essential`.
 
 ## Steps
 
-* Run `$ git clone --recursive https://github.com/GTAmodding/re3.git` to clone the project to your PC
+* Run `$ git clone --recursive https://github.com/Dima353/re3.git` to clone the project to your PC
 
 * Enter the newly created `re3` directory;
    * If you're on x86/x86_64, run `$ ./premake5Linux --with-librw gmake2`.

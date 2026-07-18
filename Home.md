@@ -6,15 +6,29 @@ Alongside the original game code, `re3` implements features and improvements tha
 
 ### Map View
 
-All [releases (.zip)](https://github.com/GTAmodding/re3#installation) includes a custom file called `models/menu.txd`. To enable this feature you must replace it in the game directory. Once done that, a "Map" option will be enabled in the Main Menu (the one when you pause the game). As shown in the figure below, the player can navigate the map and place custom way-points (a gray blip) with mouse right button.
+All [releases (.zip)](https://github.com/Dima353/re3#installation) includes a custom file called `models/menu.txd`. To enable this feature you must replace it in the game directory. Once done that, a "Map" option will be enabled in the Main Menu (the one when you pause the game). As shown in the figure below, the player can navigate the map and place custom way-points (a gray blip) with mouse right button.
 
 <p align="center"><img src="https://i.imgur.com/LsrJ2p4.png" width="300" alt="Map View"/><br><sup>Image 1: VC's map view in action (backported to III)</sup></p>
 
 ### Debug Menu
 
-Debug menu provides a series of in-game settings that can be toggled by the user using the mouse. It can be activated by pressing `Control+M`. The following image (1) shows what it looks like. The code that implements this module can be found in `src/extras/debugmenu`{[.cpp](https://github.com/GTAmodding/re3/blob/master/src/extras/debugmenu.cpp) [.h](https://github.com/GTAmodding/re3/blob/master/src/extras/debugmenu.h)}.
+Debug menu provides a series of in-game settings that can be toggled by the user using the mouse. It can be activated by pressing `Control+M`, or by pressing `X`+`R` on a Nintendo Switch controller. The following image (1) shows what it looks like. The code that implements this module can be found in `src/extras/debugmenu`{[.cpp](https://github.com/Dima353/re3/blob/master/src/extras/debugmenu.cpp) [.h](https://github.com/Dima353/re3/blob/master/src/extras/debugmenu.h)}.
 
 <p align="center"><img src="https://i.imgur.com/GQyUEtX.png" width="300" alt="Debug Menu"/><br><sup>Image 1: Debug Menu in action</sup></p>
+
+## This Repository
+
+This fork targets the **Nintendo Switch**. Both games live here, in separate branches:
+
+* `master` - `re3` (GTA III)
+* `miami` - `reVC` (GTA Vice City)
+
+See [[Building on Nintendo Switch]] for the toolchain, build flags and packaging.
+
+Each game is built in two variants, selected by the `RE3_RT`/`REVC_RT` CMake option:
+
+* **10thAE** - the Revisited Trilogy edition (reworked HUD, menus, controller artwork and fonts)
+* **vanilla** - stock resources and behaviour
 
 ## Derived Work
 

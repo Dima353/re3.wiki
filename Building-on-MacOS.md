@@ -13,7 +13,7 @@ to be installed via Homebrew or MacPorts.
 
 * Switch to another directory which you will use for building premake5, and build your own premake5 from source (Not explained in this tutorial).
 
-* Switch to a directory you want to use for building re3, and run `$ git clone --recursive https://github.com/GTAmodding/re3.git` to clone the project to your PC.
+* Switch to a directory you want to use for building re3, and run `$ git clone --recursive https://github.com/Dima353/re3.git` to clone the project to your PC.
 
 * Enter the newly created `re3` directory.  
 
